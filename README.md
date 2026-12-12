@@ -2,6 +2,7 @@
 
 A 2D top-down roguelike arena survival game built in **Unity 6.7 LTS (`6000.7.0f1`)**, where a student fights through relentless waves of **Exam Papers** using auto-targeting pencils before facing the ultimate **Corporate Offer** boss.
 
+Live Link - https://vaibhav-ops2077.github.io/PLACEMENT-PANIC/
 ---
 
 ## Game Objective
